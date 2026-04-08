@@ -1,3 +1,6 @@
+//monster interaction include randomness movement, move in randan x and y at the same time keep moving toward player
+//when monster touch the jet game over
+//monster have explode animation using for loop and array.
 class Monster {// Create monster class as enemy in the game for updating status
 
   PVector pos;// monster's current position on the screen
