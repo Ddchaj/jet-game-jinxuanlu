@@ -1,3 +1,4 @@
+//I give each game paper one values to represent it's status. by using the 'if'conditional code,to switch the game status value can change the whole game page.
 // Insert all the the image that used in the game
 PImage[] jetImage;//image for jet, using arraylist is because to include the animation of the flame of the jet
 PImage monsterImage;//image for monster
