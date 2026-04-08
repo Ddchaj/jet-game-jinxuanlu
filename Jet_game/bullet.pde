@@ -1,3 +1,4 @@
+//bullet interaction using for loop, condition code, array for animation and boolean to fire the bullet.
 class Bullet {// Define the Bullet class for the projectile shot by the jet,update's value and status
 
   PVector pos;// bullet's current position on the screen
